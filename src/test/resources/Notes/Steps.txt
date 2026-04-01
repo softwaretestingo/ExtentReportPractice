@@ -1,0 +1,7 @@
+1. Create A Maven Project
+2. Add All the Required Dependency [Selenium, TestNG,Extent Report]
+3. Add The Test Classes
+4. Create the Test Runner File
+5. Create a Package under src/main/java [com.softwaretestingo.listeners]
+6. Add a Java File ExtentReportListener.java
+7. Add the Listeners Details in The Runner File / Class
